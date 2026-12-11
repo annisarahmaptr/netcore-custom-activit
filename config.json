@@ -1,0 +1,68 @@
+{
+  "workflowApiVersion": "1.1",
+  "metaData": {
+    "icon": "icon.png",
+    "category": "message"
+  },
+  "type": "REST",
+  "lang": {
+    "en-US": {
+      "name": "Netcore Email",
+      "description": "Kirim email melalui Netcore API"
+    }
+  },
+  "arguments": {
+    "execute": {
+      "inArguments": [
+        {
+          "email": ""
+        },
+        {
+          "firstName": ""
+        }
+      ],
+      "outArguments": [],
+      "url": "https://GANTI-URL-MIDDLEWARE-KAMU/execute",
+      "verb": "POST",
+      "body": "",
+      "format": "json",
+      "useJwt": false,
+      "timeout": 10000
+    }
+  },
+  "configurationArguments": {
+    "save": {
+      "url": "https://GANTI-URL-MIDDLEWARE-KAMU/save",
+      "verb": "POST",
+      "useJwt": false
+    },
+    "publish": {
+      "url": "https://GANTI-URL-MIDDLEWARE-KAMU/publish",
+      "verb": "POST",
+      "useJwt": false
+    },
+    "validate": {
+      "url": "https://GANTI-URL-MIDDLEWARE-KAMU/validate",
+      "verb": "POST",
+      "useJwt": false
+    },
+    "stop": {
+      "url": "https://GANTI-URL-MIDDLEWARE-KAMU/stop",
+      "verb": "POST",
+      "useJwt": false
+    }
+  },
+  "wizardSteps": [
+    {
+      "label": "Konfigurasi Email",
+      "active": true
+    }
+  ],
+  "userInterfaces": {
+    "configModal": {
+      "height": 420,
+      "width": 560,
+      "fullscreen": false
+    }
+  }
+}
